@@ -1,0 +1,24 @@
+data/posts/personal-development/podcast-aftertaste.md
+  60e17ab2100a8d42 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "bzl_git_version": "0.1.11",
+  "base_commit_sha": "f1b057bc1d5f3506e959fe4251b744b75d283122",
+  "prompts": {
+    "60e17ab2100a8d42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4fcb101a-2386-4ae4-82b7-9691e5d1e926",
+        "model": "qwen3.6-plus",
+        "ide": "claude-cli"
+      },
+      "human_author": "chaosflutter",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 0,
+      "accepted_lines": 39,
+      "overriden_lines": 0
+    }
+  }
+}
