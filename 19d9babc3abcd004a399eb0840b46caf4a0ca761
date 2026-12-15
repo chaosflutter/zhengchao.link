@@ -1,0 +1,170 @@
+data/authors/default.mdx
+  193e8c5e9d35fea1 12-21
+css/tailwind.css
+  193e8c5e9d35fea1 5-10,13-18,21-26,29-62,65-81,84-85,87-93,95-97,99-101,103-114,117-119,122-124,127-131,134-135,138-144,151,154-166,168-218,221-223,225-315,318-323,325-331,334,338-340,343-354,357-359,362-377,380-383,386-390,393-406,409-415,417-426,428-685,687-4267
+libs/mdx.ts
+  193e8c5e9d35fea1 21,133-138
+libs/excerpt.ts
+  193e8c5e9d35fea1 1-42
+public/static/favicons/site.webmanifest
+  193e8c5e9d35fea1 2-3,6-12,16-17
+public/fonts/OFL-Fraunces.txt
+  193e8c5e9d35fea1 1-93
+public/fonts/OFL-Newsreader.txt
+  193e8c5e9d35fea1 1-93
+components/ShortcutsDialog.tsx
+  193e8c5e9d35fea1 1-125
+tailwind.config.js
+  193e8c5e9d35fea1 7-11,59-61,64-72
+pages/projects.tsx
+  193e8c5e9d35fea1 1,3,17-32,34-39
+components/post/BlogTopics.tsx
+  193e8c5e9d35fea1 9-15
+components/TerminalDesk.tsx
+  193e8c5e9d35fea1 1-218
+components/homepage/FeaturedPosts.tsx
+  193e8c5e9d35fea1 4,6-13,16-26,29-33,36-39,41-48,50-62,67-68
+layouts/ListLayout.tsx
+  193e8c5e9d35fea1 1-2,5,7-24,27-58,62-79,81-119
+public/fonts/OFL-JetBrainsMono.txt
+  193e8c5e9d35fea1 1-93
+pages/_app.tsx
+  193e8c5e9d35fea1 11-16
+components/SocialButtons.tsx
+  193e8c5e9d35fea1 1,10,12-29,32-50,52-53,55-57
+types/data.ts
+  193e8c5e9d35fea1 5
+components/LayoutWrapper.tsx
+  193e8c5e9d35fea1 1-2,6-16,19,21-94,98-119,121
+components/post/BlogMeta.tsx
+  193e8c5e9d35fea1 6,8-13
+components/PostsSearch.tsx
+  193e8c5e9d35fea1 2,4-5,7,9-10,13-19,21-28,30-41
+components/Tag.tsx
+  193e8c5e9d35fea1 6
+data/headerNavLinks.ts
+  193e8c5e9d35fea1 2-6
+components/MobileNav.tsx
+  193e8c5e9d35fea1 1,4-57,60-79,81-109,112-125
+components/ZineMarks.tsx
+  193e8c5e9d35fea1 1-491
+pages/post/[...slug].tsx
+  193e8c5e9d35fea1 67
+components/ProjectArtwork.tsx
+  193e8c5e9d35fea1 1-210
+pages/posts.tsx
+  193e8c5e9d35fea1 20-25
+types/layout.ts
+  193e8c5e9d35fea1 8,29-31
+types/components.ts
+  193e8c5e9d35fea1 35
+components/ThemeSwitcher.tsx
+  193e8c5e9d35fea1 6,10,14-15,17-18,20-37,39-42
+layouts/SnippetLayout.tsx
+  193e8c5e9d35fea1 1,7-30,36
+components/Pre.tsx
+  193e8c5e9d35fea1 1-2,4,6-8,10-30,33-55,57-63
+components/SnippetCard.tsx
+  193e8c5e9d35fea1 6,9-16,18-25
+components/ScrollTopButton.tsx
+  193e8c5e9d35fea1 7-10,14-15,20-22,24-25,27-32
+pages/_document.tsx
+  193e8c5e9d35fea1 9-13,16-20,23,25,28-31,34-36,38-40,42-45,48
+layouts/AuthorLayout.tsx
+  193e8c5e9d35fea1 2-4,17-62
+components/homepage/DeskScene.tsx
+  193e8c5e9d35fea1 1-166
+types/mdx.ts
+  193e8c5e9d35fea1 24
+components/ProjectCard.tsx
+  193e8c5e9d35fea1 1-2,4,6-17,20-42,44-59,61-64,66,69-78,81
+components/SocialAccounts.tsx
+  193e8c5e9d35fea1 3-25,28-49
+components/homepage/DeskArtwork.tsx
+  193e8c5e9d35fea1 1-903
+public/static/favicons/terminal-zine.svg
+  193e8c5e9d35fea1 1-7
+components/PostListItem.tsx
+  193e8c5e9d35fea1 1,6-13,16-42,45
+components/Footer.tsx
+  193e8c5e9d35fea1 1,3-4,6-10,12,14-15,17-68,70-71,74,76-87,89-94
+pages/index.tsx
+  193e8c5e9d35fea1 1-2,4-7,10,13-25,28-38,40-48,51-57,64-104,106-207
+components/PageMasthead.tsx
+  193e8c5e9d35fea1 1-54
+pages/404.tsx
+  193e8c5e9d35fea1 1,3,7-13,15-40,42-43
+components/MenuToggler.tsx
+  193e8c5e9d35fea1 1-7,10-13,15,17-32
+layouts/PostSimple.tsx
+  193e8c5e9d35fea1 2,7-8,13-35,37-40,46,49-81,83-86,89-91,94-96,98-130,132-161,163,165,168-178,181-204
+components/Header.tsx
+  193e8c5e9d35fea1 7,9-24,28-68,70
+pages/topics.tsx
+  193e8c5e9d35fea1 2,15-18,26-41,43-64
+pages/topics/[topic].tsx
+  193e8c5e9d35fea1 62-69
+pages/snippets/index.tsx
+  193e8c5e9d35fea1 17
+data/projectsData.ts
+  193e8c5e9d35fea1 2,9,15-19
+package.json
+  193e8c5e9d35fea1 93-94
+.gitignore
+  3f6ffb24ada46b9d 45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "bzl_git_version": "0.1.56",
+  "base_commit_sha": "19d9babc3abcd004a399eb0840b46caf4a0ca761",
+  "prompts": {
+    "193e8c5e9d35fea1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278f1-79a1-7900-8b0d-759f322d358b",
+        "model": "DeepSeek/deepseek-v4-flash",
+        "ide": "codex-desktop"
+      },
+      "human_author": "zhengchao",
+      "transcript_path": "/Users/boss/.codex/sessions/2026/12/15/rollout-2026-12-15T17-03-41-01a278f1-79a1-7900-8b0d-759f322d358b.jsonl",
+      "total_additions": 9112,
+      "total_deletions": 1742,
+      "accepted_lines": 8280,
+      "overriden_lines": 0,
+      "usage": {
+        "input_tokens": 207091,
+        "output_tokens": 212555,
+        "cache_read_tokens": 76771968,
+        "cache_write_tokens": 0,
+        "reasoning_output_tokens": 101360,
+        "total_tokens": 77191614,
+        "cost_usd": 0.38891600000000004,
+        "cost_cny": 2.606413
+      }
+    },
+    "3f6ffb24ada46b9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27986-0aa7-7543-ba01-668a75a29580",
+        "model": "DeepSeek/deepseek-v4-flash",
+        "ide": "codex-desktop"
+      },
+      "human_author": "zhengchao",
+      "transcript_path": "/Users/boss/.codex/sessions/2026/12/15/rollout-2026-12-15T19-45-57-01a27986-0aa7-7543-ba01-668a75a29580.jsonl",
+      "total_additions": 69,
+      "total_deletions": 0,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "usage": {
+        "input_tokens": 59415,
+        "output_tokens": 40471,
+        "cache_read_tokens": 16612864,
+        "cache_write_tokens": 0,
+        "reasoning_output_tokens": 20538,
+        "total_tokens": 16712750,
+        "cost_usd": 0.08303100000000004,
+        "cost_cny": 0.556452
+      }
+    }
+  }
+}
