@@ -3,7 +3,7 @@ import Document, { Head, Html, Main, NextScript } from 'next/document'
 class MyDocument extends Document {
   render() {
     return (
-      <Html lang="en">
+      <Html lang="zh-CN">
         <Head>
           <link
             rel="apple-touch-icon"
@@ -23,9 +23,13 @@ class MyDocument extends Document {
             href="/static/favicons/hat.jpg"
           />
           <link rel="manifest" href="/static/favicons/site.webmanifest" />
-          <link rel="mask-icon" href="/static/favicons/hat.png" color="#fff" />
-          <meta name="msapplication-TileColor" content="#000000" />
-          <meta name="theme-color" content="#000000" />
+          <link
+            rel="mask-icon"
+            href="/static/favicons/hat.png"
+            color="#14171E"
+          />
+          <meta name="msapplication-TileColor" content="#14171E" />
+          <meta name="theme-color" content="#14171E" />
           <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
 
           <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -35,15 +39,11 @@ class MyDocument extends Document {
             crossOrigin="anonymous"
           />
           <link
-            href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
-            rel="stylesheet"
-          />
-          <link
-            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Silkscreen:wght@400;700&display=swap"
             rel="stylesheet"
           />
         </Head>
-        <body className="bg-[#f7f5f3] text-black antialiased dark:bg-dark dark:text-white">
+        <body className="bg-bc-paper text-bc-ink-dark antialiased selection:bg-bc-gold/40 selection:text-bc-ink-dark">
           <Main />
           <NextScript />
         </body>

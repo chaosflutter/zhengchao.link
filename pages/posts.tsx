@@ -14,10 +14,15 @@ export default function Blog({ posts }: BlogListProps) {
   return (
     <>
       <PageSeo
-        title={`All posts - ${siteMetadata.author}`}
+        title={`Writings - ${siteMetadata.author}`}
         description={siteMetadata.description}
       />
-      <ListLayout posts={posts} title="All Posts" />
+      <ListLayout
+        posts={posts}
+        title="writings"
+        description="一砖一瓦记录前端工程、编辑器工具链，以及听播客与阅读留下的「余味」。"
+        sprite="brick"
+      />
     </>
   )
 }

@@ -16,10 +16,10 @@ importers:
         version: 4.11.0(prisma@4.11.0)
       '@tailwindcss/forms':
         specifier: ^0.5.3
-        version: 0.5.3(tailwindcss@3.2.7)
+        version: 0.5.3(tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)))
       '@tailwindcss/typography':
         specifier: ^0.5.9
-        version: 0.5.9(tailwindcss@3.2.7)
+        version: 0.5.9(tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)))
       autoprefixer:
         specifier: ^10.4.13
         version: 10.4.13(postcss@8.4.21)
@@ -49,16 +49,16 @@ importers:
         version: 9.2.1(esbuild@0.17.11)
       next:
         specifier: ^13.4.10
-        version: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0)(react@18.2.0)
+        version: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       next-themes:
         specifier: ^0.2.1
-        version: 0.2.1(next@13.4.10)(react-dom@18.2.0)(react@18.2.0)
+        version: 0.2.1(next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       postcss:
         specifier: ^8.4.21
         version: 8.4.21
       postcss-loader:
         specifier: ^7.0.2
-        version: 7.0.2(postcss@8.4.21)(webpack@5.83.0)
+        version: 7.0.2(postcss@8.4.21)(webpack@5.83.0(esbuild@0.17.11))
       react:
         specifier: 18.2.0
         version: 18.2.0
@@ -97,14 +97,10 @@ importers:
         version: 2.1.0(react@18.2.0)
       tailwindcss:
         specifier: ^3.2.7
-        version: 3.2.7(postcss@8.4.21)(ts-node@10.9.1)
+        version: 3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))
       typed.js:
         specifier: ^2.0.12
         version: 2.0.12
-    optionalDependencies:
-      esbuild-linux-64:
-        specifier: ^0.15.18
-        version: 0.15.18
     devDependencies:
       '@commitlint/cli':
         specifier: ^17.4.4
@@ -121,6 +117,9 @@ importers:
       '@svgr/webpack':
         specifier: ^6.5.1
         version: 6.5.1
+      '@types/node':
+        specifier: 18.19.76
+        version: 18.19.76
       '@types/react':
         specifier: ^18.0.28
         version: 18.0.28
@@ -147,10 +146,10 @@ importers:
         version: 6.7.1(eslint@8.35.0)
       eslint-plugin-prettier:
         specifier: ^4.2.1
-        version: 4.2.1(eslint-config-prettier@8.7.0)(eslint@8.35.0)(prettier@2.8.4)
+        version: 4.2.1(eslint-config-prettier@8.7.0(eslint@8.35.0))(eslint@8.35.0)(prettier@2.8.4)
       file-loader:
         specifier: ^6.2.0
-        version: 6.2.0(webpack@5.83.0)
+        version: 6.2.0(webpack@5.83.0(esbuild@0.17.11))
       globby:
         specifier: ^13.1.3
         version: 13.1.3
@@ -165,7 +164,7 @@ importers:
         version: 13.1.4
       next-remote-watch:
         specifier: ^2.0.0
-        version: 2.0.0(next@13.4.10)
+        version: 2.0.0(next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       prettier:
         specifier: ^2.8.4
         version: 2.8.4
@@ -174,7 +173,7 @@ importers:
         version: 3.2.4(prettier@2.8.4)(typescript@4.9.5)
       prettier-plugin-tailwindcss:
         specifier: ^0.2.4
-        version: 0.2.4(prettier-plugin-organize-imports@3.2.4)(prettier@2.8.4)
+        version: 0.2.4(prettier-plugin-organize-imports@3.2.4(prettier@2.8.4)(typescript@4.9.5))(prettier@2.8.4)
       prisma:
         specifier: ^4.11.0
         version: 4.11.0
@@ -202,6 +201,10 @@ importers:
       unist-util-visit:
         specifier: ^4.1.2
         version: 4.1.2
+    optionalDependencies:
+      esbuild-linux-64:
+        specifier: ^0.15.18
+        version: 0.15.18
 
 packages:
 
@@ -1124,28 +1127,24 @@ packages:
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@next/swc-linux-arm64-musl@13.4.10':
     resolution: {integrity: sha512-F+VlcWijX5qteoYIOxNiBbNE8ruaWuRlcYyIRK10CugqI/BIeCDzEDyrHIHY8AWwbkTwe6GRHabMdE688Rqq4Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@next/swc-linux-x64-gnu@13.4.10':
     resolution: {integrity: sha512-WDv1YtAV07nhfy3i1visr5p/tjiH6CeXp4wX78lzP1jI07t4PnHHG1WEDFOduXh3WT4hG6yN82EQBQHDi7hBrQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@next/swc-linux-x64-musl@13.4.10':
     resolution: {integrity: sha512-zFkzqc737xr6qoBgDa3AwC7jPQzGLjDlkNmt/ljvQJ/Veri5ECdHjZCUuiTUfVjshNIIpki6FuP0RaQYK9iCRg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@next/swc-win32-arm64-msvc@13.4.10':
     resolution: {integrity: sha512-IboRS8IWz5mWfnjAdCekkl8s0B7ijpWeDwK2O8CdgZkoCDY0ZQHBSGiJ2KViAG6+BJVfLvcP+a2fh6cdyBr9QQ==}
@@ -1370,8 +1369,11 @@ packages:
   '@types/ms@0.7.31':
     resolution: {integrity: sha512-iiUgKzV9AuaEkZqkOLDIvlQiL6ltuZd9tGcW3gwpnX8JbuiuhFlEGmmFXEXkN50Cvq7Os88IY2v0dkDqXYWVgA==}
 
-  '@types/node@20.1.7':
-    resolution: {integrity: sha512-WCuw/o4GSwDGMoonES8rcvwsig77dGCMbZDrZr2x4ZZiNW4P/gcoZXe/0twgtobcTkmg9TuKflxYL/DuwDyJzg==}
+  '@types/node@18.19.76':
+    resolution: {integrity: sha512-yvR7Q9LdPz2vGpmpJX5LolrgRdWvB67MJKDPSgIIzpFbaf9a1j/f5DnLp5VDyHGMR0QZHlTr1afsD87QCXFHKw==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/normalize-package-data@2.4.1':
     resolution: {integrity: sha512-Gj7cI7z+98M282Tqmp2K5EIsoouUEzbBJhQQzDE3jSIRk6r9gsz0oUokqIUR4u1R3dMHo0pDHM7sNOHyhulypw==}
@@ -1477,10 +1479,10 @@ packages:
     resolution: {integrity: sha512-JM7AhRcE+yW2GWYaKeHL5vt4xqee5N2WcezptmgyhNS+ScggqcT1OtXykhAb13Sn5Yas0j2uv9tHgrjwvzAP4A==}
 
   '@xtuc/ieee754@1.2.0':
-    resolution: {integrity: sha512-DX8nKgqcGwsc0eJSqYt5lwP4DH5FlHnmuWWBRy7X0NcaGR0ZtuyeESgMwTYVEtxmsNGY+qit4QYT/MIYTOTPeA==}
+    resolution: {integrity: sha1-7vAUoxRa5Hehy8AM0eVSM23Ot5A=}
 
   '@xtuc/long@4.2.2':
-    resolution: {integrity: sha512-NuHqBY1PB/D8xU6s/thBgOAiAP7HOYDQ32+BFZILJ8ivkUkAHQnWfn6WhL79Owj1qmUnoN/YPhktdIoucipkAQ==}
+    resolution: {integrity: sha1-0pHGpOl5ibXGHZrPOWrk/hM6cY0=}
 
   JSONStream@1.3.5:
     resolution: {integrity: sha512-E+iruNOY8VV9s4JEbe1aNEm6MiszPRr/UfcHMz0TQh1BXSxHK+ASV1R6W4HpjBhSeS+54PIsAMCBmwD06LLsqQ==}
@@ -1802,7 +1804,7 @@ packages:
     resolution: {integrity: sha512-jJ0bqzaylmJtVnNgzTeSOs8DPavpbYgEr/b0YL8/2GO3xJEhInFmhKMUnEJQjZumK7KXGFhUy89PrsJWlakBVg==}
 
   chrome-trace-event@1.0.3:
-    resolution: {integrity: sha512-p3KULyQg4S7NIHixdwbGX+nFHkoBiA4YQmyWtjb8XngSKV124nJmRysgAeujbUVb15vh+RvFUfCPqU7rXk+hZg==}
+    resolution: {integrity: sha1-EBXs7UdB4V0GZkqVfbv1DQQeJqw=}
     engines: {node: '>=6.0'}
 
   classnames@2.3.2:
@@ -1886,7 +1888,7 @@ packages:
     engines: {node: '>=14'}
 
   commander@2.20.3:
-    resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
+    resolution: {integrity: sha1-/UhehMA+tIgcIHIrpIA16FMa6zM=}
 
   commander@5.1.0:
     resolution: {integrity: sha512-P0CysNDQ7rtVw4QIQtm+MRxV66vKFSvlsQvGYXZWR3qFU0jlMKHZZZgw8e+8DSah4UDKMqnknRDQz+xuQXQ/Zg==}
@@ -2376,7 +2378,7 @@ packages:
     engines: {node: '>=4.0'}
 
   estraverse@4.3.0:
-    resolution: {integrity: sha512-39nnKffWz8xN1BU/2c79n9nB9HDzo0niYUqx6xyqUnyoAnQyyWpOTdZEeiCch8BBu515t4wp9ZmgVfVhn9EBpw==}
+    resolution: {integrity: sha1-OYrT88WiSUi+dyXoPRGn3ijNvR0=}
     engines: {node: '>=4.0'}
 
   estraverse@5.3.0:
@@ -2417,7 +2419,7 @@ packages:
     engines: {node: '>= 0.6'}
 
   events@3.3.0:
-    resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
+    resolution: {integrity: sha1-Mala0Kkk4tLEGagTrrLE6HjqdAA=}
     engines: {node: '>=0.8.x'}
 
   execa@5.1.1:
@@ -3498,7 +3500,7 @@ packages:
     engines: {node: '>= 0.6'}
 
   neo-async@2.6.2:
-    resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
+    resolution: {integrity: sha1-tKr7k+OustgXTKU88WOrfXMIMF8=}
 
   next-remote-watch@2.0.0:
     resolution: {integrity: sha512-FyKDFMwbjKCPdu8ypZ8WTkDBzuxnH6rgfR89vgQwsND4ErrfXnDFZcZJAmSpwND6QA7G9f0DRzYMSdspY6t8Uw==}
@@ -3935,7 +3937,7 @@ packages:
     engines: {node: '>=10'}
 
   randombytes@2.1.0:
-    resolution: {integrity: sha512-vYl3iOX+4CKUWuxGi9Ukhie6fsqXqS9FE2Zaic4tNFD2N2QQaXOMFbuKK4QmDHC0JO6B1Zp41J0LpT0oR68amQ==}
+    resolution: {integrity: sha1-32+ENy8CcNxlzfYpE0mrekc9Tyo=}
 
   range-parser@1.2.1:
     resolution: {integrity: sha512-Hrgsx+orqoygnmhFbKaHE6c296J+HTAQXoxEF6gNupROmmGJRoyzfG3ccAveqCBrwr/2yxQ5BVd/GTl5agOwSg==}
@@ -4665,6 +4667,12 @@ packages:
 
   unbox-primitive@1.0.2:
     resolution: {integrity: sha512-61pPlCD9h51VoreyJ0BReideM3MDKMKnh6+V9L08331ipq6Q8OFXZYiqP6n/tbHx4s5I9uRhcye6BrbkizkBDw==}
+
+  undici-types@5.26.5:
+    resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
+
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   unfetch@5.0.0:
     resolution: {integrity: sha512-3xM2c89siXg0nHvlmYsQ2zkLASvVMBisZm5lF3gFDqfF2xonNStDJyMpvaOBe0a1Edxmqrf2E0HBdmy9QyZaeg==}
@@ -5763,15 +5771,15 @@ snapshots:
       '@commitlint/execute-rule': 17.4.0
       '@commitlint/resolve-extends': 17.4.4
       '@commitlint/types': 17.4.4
-      '@types/node': 20.1.7
+      '@types/node': 26.6.12
       chalk: 4.1.2
       cosmiconfig: 8.1.3
-      cosmiconfig-typescript-loader: 4.3.0(@types/node@20.1.7)(cosmiconfig@8.1.3)(ts-node@10.9.1)(typescript@4.9.5)
+      cosmiconfig-typescript-loader: 4.3.0(@types/node@26.6.12)(cosmiconfig@8.1.3)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))(typescript@4.9.5)
       lodash.isplainobject: 4.0.6
       lodash.merge: 4.6.2
       lodash.uniq: 4.5.0
       resolve-from: 5.0.0
-      ts-node: 10.9.1(@types/node@20.1.7)(typescript@4.9.5)
+      ts-node: 10.9.1(@types/node@26.6.12)(typescript@4.9.5)
       typescript: 4.9.5
     transitivePeerDependencies:
       - '@swc/core'
@@ -6114,6 +6122,7 @@ snapshots:
   '@prisma/client@4.11.0(prisma@4.11.0)':
     dependencies:
       '@prisma/engines-version': 4.11.0-57.8fde8fef4033376662cad983758335009d522acb
+    optionalDependencies:
       prisma: 4.11.0
 
   '@prisma/engines-version@4.11.0-57.8fde8fef4033376662cad983758335009d522acb': {}
@@ -6215,18 +6224,18 @@ snapshots:
     dependencies:
       tslib: 2.5.0
 
-  '@tailwindcss/forms@0.5.3(tailwindcss@3.2.7)':
+  '@tailwindcss/forms@0.5.3(tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)))':
     dependencies:
       mini-svg-data-uri: 1.4.4
-      tailwindcss: 3.2.7(postcss@8.4.21)(ts-node@10.9.1)
+      tailwindcss: 3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))
 
-  '@tailwindcss/typography@0.5.9(tailwindcss@3.2.7)':
+  '@tailwindcss/typography@0.5.9(tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)))':
     dependencies:
       lodash.castarray: 4.4.0
       lodash.isplainobject: 4.0.6
       lodash.merge: 4.6.2
       postcss-selector-parser: 6.0.10
-      tailwindcss: 3.2.7(postcss@8.4.21)(ts-node@10.9.1)
+      tailwindcss: 3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))
 
   '@trysound/sax@0.2.0': {}
 
@@ -6280,7 +6289,13 @@ snapshots:
 
   '@types/ms@0.7.31': {}
 
-  '@types/node@20.1.7': {}
+  '@types/node@18.19.76':
+    dependencies:
+      undici-types: 5.26.5
+
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
 
   '@types/normalize-package-data@2.4.1': {}
 
@@ -6311,6 +6326,7 @@ snapshots:
       '@typescript-eslint/typescript-estree': 5.59.6(typescript@4.9.5)
       debug: 4.3.4(supports-color@9.3.1)
       eslint: 8.35.0
+    optionalDependencies:
       typescript: 4.9.5
     transitivePeerDependencies:
       - supports-color
@@ -6331,6 +6347,7 @@ snapshots:
       is-glob: 4.0.3
       semver: 7.5.1
       tsutils: 3.21.0(typescript@4.9.5)
+    optionalDependencies:
       typescript: 4.9.5
     transitivePeerDependencies:
       - supports-color
@@ -6888,11 +6905,11 @@ snapshots:
     dependencies:
       browserslist: 4.21.5
 
-  cosmiconfig-typescript-loader@4.3.0(@types/node@20.1.7)(cosmiconfig@8.1.3)(ts-node@10.9.1)(typescript@4.9.5):
+  cosmiconfig-typescript-loader@4.3.0(@types/node@26.6.12)(cosmiconfig@8.1.3)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))(typescript@4.9.5):
     dependencies:
-      '@types/node': 20.1.7
+      '@types/node': 26.6.12
       cosmiconfig: 8.1.3
-      ts-node: 10.9.1(@types/node@20.1.7)(typescript@4.9.5)
+      ts-node: 10.9.1(@types/node@26.6.12)(typescript@4.9.5)
       typescript: 4.9.5
 
   cosmiconfig@7.1.0:
@@ -6964,6 +6981,7 @@ snapshots:
   debug@4.3.4(supports-color@9.3.1):
     dependencies:
       ms: 2.1.2
+    optionalDependencies:
       supports-color: 9.3.1
 
   decamelize-keys@1.1.1:
@@ -7240,11 +7258,12 @@ snapshots:
       '@typescript-eslint/parser': 5.59.6(eslint@8.35.0)(typescript@4.9.5)
       eslint: 8.35.0
       eslint-import-resolver-node: 0.3.7
-      eslint-import-resolver-typescript: 3.5.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5)(eslint@8.35.0)
-      eslint-plugin-import: 2.27.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0)
+      eslint-import-resolver-typescript: 3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0)
+      eslint-plugin-import: 2.27.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0)
       eslint-plugin-jsx-a11y: 6.7.1(eslint@8.35.0)
       eslint-plugin-react: 7.32.2(eslint@8.35.0)
       eslint-plugin-react-hooks: 4.6.0(eslint@8.35.0)
+    optionalDependencies:
       typescript: 4.9.5
     transitivePeerDependencies:
       - eslint-import-resolver-webpack
@@ -7262,13 +7281,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5)(eslint@8.35.0):
+  eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0):
     dependencies:
       debug: 4.3.4(supports-color@9.3.1)
       enhanced-resolve: 5.14.0
       eslint: 8.35.0
-      eslint-module-utils: 2.8.0(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0)
-      eslint-plugin-import: 2.27.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0)
+      eslint-module-utils: 2.8.0(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0)
+      eslint-plugin-import: 2.27.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0)
       get-tsconfig: 4.5.0
       globby: 13.1.3
       is-core-module: 2.12.1
@@ -7280,19 +7299,19 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-module-utils@2.8.0(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0):
+  eslint-module-utils@2.8.0(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0):
     dependencies:
-      '@typescript-eslint/parser': 5.59.6(eslint@8.35.0)(typescript@4.9.5)
       debug: 3.2.7
+    optionalDependencies:
+      '@typescript-eslint/parser': 5.59.6(eslint@8.35.0)(typescript@4.9.5)
       eslint: 8.35.0
       eslint-import-resolver-node: 0.3.7
-      eslint-import-resolver-typescript: 3.5.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5)(eslint@8.35.0)
+      eslint-import-resolver-typescript: 3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-import@2.27.5(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0):
+  eslint-plugin-import@2.27.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0):
     dependencies:
-      '@typescript-eslint/parser': 5.59.6(eslint@8.35.0)(typescript@4.9.5)
       array-includes: 3.1.6
       array.prototype.flat: 1.3.1
       array.prototype.flatmap: 1.3.1
@@ -7300,7 +7319,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 8.35.0
       eslint-import-resolver-node: 0.3.7
-      eslint-module-utils: 2.8.0(@typescript-eslint/parser@5.59.6)(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5)(eslint@8.35.0)
+      eslint-module-utils: 2.8.0(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-import-resolver-typescript@3.5.5(@typescript-eslint/parser@5.59.6(eslint@8.35.0)(typescript@4.9.5))(eslint-import-resolver-node@0.3.7)(eslint-plugin-import@2.27.5(eslint@8.35.0))(eslint@8.35.0))(eslint@8.35.0)
       has: 1.0.3
       is-core-module: 2.12.1
       is-glob: 4.0.3
@@ -7309,6 +7328,8 @@ snapshots:
       resolve: 1.22.2
       semver: 6.3.0
       tsconfig-paths: 3.14.2
+    optionalDependencies:
+      '@typescript-eslint/parser': 5.59.6(eslint@8.35.0)(typescript@4.9.5)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -7334,12 +7355,13 @@ snapshots:
       object.fromentries: 2.0.6
       semver: 6.3.0
 
-  eslint-plugin-prettier@4.2.1(eslint-config-prettier@8.7.0)(eslint@8.35.0)(prettier@2.8.4):
+  eslint-plugin-prettier@4.2.1(eslint-config-prettier@8.7.0(eslint@8.35.0))(eslint@8.35.0)(prettier@2.8.4):
     dependencies:
       eslint: 8.35.0
-      eslint-config-prettier: 8.7.0(eslint@8.35.0)
       prettier: 2.8.4
       prettier-linter-helpers: 1.0.0
+    optionalDependencies:
+      eslint-config-prettier: 8.7.0(eslint@8.35.0)
 
   eslint-plugin-react-hooks@4.6.0(eslint@8.35.0):
     dependencies:
@@ -7599,7 +7621,7 @@ snapshots:
     dependencies:
       flat-cache: 3.0.4
 
-  file-loader@6.2.0(webpack@5.83.0):
+  file-loader@6.2.0(webpack@5.83.0(esbuild@0.17.11)):
     dependencies:
       loader-utils: 2.0.4
       schema-utils: 3.1.2
@@ -8202,7 +8224,7 @@ snapshots:
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 20.1.7
+      '@types/node': 26.6.12
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -8912,23 +8934,23 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next-remote-watch@2.0.0(next@13.4.10):
+  next-remote-watch@2.0.0(next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)):
     dependencies:
       chalk: 4.1.2
       chokidar: 3.5.3
       commander: 5.1.0
       express: 4.18.2
-      next: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0)(react@18.2.0)
+      next: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  next-themes@0.2.1(next@13.4.10)(react-dom@18.2.0)(react@18.2.0):
+  next-themes@0.2.1(next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
-      next: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0)(react@18.2.0)
+      next: 13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0)(react@18.2.0):
+  next@13.4.10(@babel/core@7.21.8)(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@next/env': 13.4.10
       '@swc/helpers': 0.5.1
@@ -9187,14 +9209,15 @@ snapshots:
       camelcase-css: 2.0.1
       postcss: 8.4.21
 
-  postcss-load-config@3.1.4(postcss@8.4.21)(ts-node@10.9.1):
+  postcss-load-config@3.1.4(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)):
     dependencies:
       lilconfig: 2.1.0
-      postcss: 8.4.21
-      ts-node: 10.9.1(@types/node@20.1.7)(typescript@4.9.5)
       yaml: 1.10.2
+    optionalDependencies:
+      postcss: 8.4.21
+      ts-node: 10.9.1(@types/node@26.6.12)(typescript@4.9.5)
 
-  postcss-loader@7.0.2(postcss@8.4.21)(webpack@5.83.0):
+  postcss-loader@7.0.2(postcss@8.4.21)(webpack@5.83.0(esbuild@0.17.11)):
     dependencies:
       cosmiconfig: 7.1.0
       klona: 2.0.6
@@ -9257,9 +9280,10 @@ snapshots:
       prettier: 2.8.4
       typescript: 4.9.5
 
-  prettier-plugin-tailwindcss@0.2.4(prettier-plugin-organize-imports@3.2.4)(prettier@2.8.4):
+  prettier-plugin-tailwindcss@0.2.4(prettier-plugin-organize-imports@3.2.4(prettier@2.8.4)(typescript@4.9.5))(prettier@2.8.4):
     dependencies:
       prettier: 2.8.4
+    optionalDependencies:
       prettier-plugin-organize-imports: 3.2.4(prettier@2.8.4)(typescript@4.9.5)
 
   prettier@2.8.4: {}
@@ -10062,9 +10086,10 @@ snapshots:
 
   styled-jsx@5.1.1(@babel/core@7.21.8)(react@18.2.0):
     dependencies:
-      '@babel/core': 7.21.8
       client-only: 0.0.1
       react: 18.2.0
+    optionalDependencies:
+      '@babel/core': 7.21.8
 
   supports-color@5.5.0:
     dependencies:
@@ -10104,7 +10129,7 @@ snapshots:
       '@pkgr/utils': 2.4.0
       tslib: 2.5.0
 
-  tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1):
+  tailwindcss@3.2.7(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5)):
     dependencies:
       arg: 5.0.2
       chokidar: 3.5.3
@@ -10123,7 +10148,7 @@ snapshots:
       postcss: 8.4.21
       postcss-import: 14.1.0(postcss@8.4.21)
       postcss-js: 4.0.1(postcss@8.4.21)
-      postcss-load-config: 3.1.4(postcss@8.4.21)(ts-node@10.9.1)
+      postcss-load-config: 3.1.4(postcss@8.4.21)(ts-node@10.9.1(@types/node@18.19.76)(typescript@4.9.5))
       postcss-nested: 6.0.0(postcss@8.4.21)
       postcss-selector-parser: 6.0.13
       postcss-value-parser: 4.2.0
@@ -10149,15 +10174,16 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  terser-webpack-plugin@5.3.8(esbuild@0.17.11)(webpack@5.83.0):
+  terser-webpack-plugin@5.3.8(esbuild@0.17.11)(webpack@5.83.0(esbuild@0.17.11)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.18
-      esbuild: 0.17.11
       jest-worker: 27.5.1
       schema-utils: 3.1.2
       serialize-javascript: 6.0.1
       terser: 5.17.4
       webpack: 5.83.0(esbuild@0.17.11)
+    optionalDependencies:
+      esbuild: 0.17.11
 
   terser@5.17.4:
     dependencies:
@@ -10202,14 +10228,14 @@ snapshots:
 
   trough@2.1.0: {}
 
-  ts-node@10.9.1(@types/node@20.1.7)(typescript@4.9.5):
+  ts-node@10.9.1(@types/node@26.6.12)(typescript@4.9.5):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       '@tsconfig/node10': 1.0.9
       '@tsconfig/node12': 1.0.11
       '@tsconfig/node14': 1.0.3
       '@tsconfig/node16': 1.0.4
-      '@types/node': 20.1.7
+      '@types/node': 26.6.12
       acorn: 8.8.2
       acorn-walk: 8.2.0
       arg: 4.1.3
@@ -10289,6 +10315,10 @@ snapshots:
       has-bigints: 1.0.2
       has-symbols: 1.0.3
       which-boxed-primitive: 1.0.2
+
+  undici-types@5.26.5: {}
+
+  undici-types@8.9.0: {}
 
   unfetch@5.0.0: {}
 
@@ -10469,7 +10499,7 @@ snapshots:
       neo-async: 2.6.2
       schema-utils: 3.1.2
       tapable: 2.2.1
-      terser-webpack-plugin: 5.3.8(esbuild@0.17.11)(webpack@5.83.0)
+      terser-webpack-plugin: 5.3.8(esbuild@0.17.11)(webpack@5.83.0(esbuild@0.17.11))
       watchpack: 2.4.0
       webpack-sources: 3.2.3
     transitivePeerDependencies:

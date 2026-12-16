@@ -52,16 +52,21 @@ export default function Tag({
   posts: BlogFrontMatter[]
   topic: string
 }) {
-  // convert space to dash
   const title = topic.split(' ').join('-')
 
   return (
     <>
       <PageSeo
-        title={`${topic} - ${siteMetadata.title}`}
+        title={`#${title} - ${siteMetadata.title}`}
         description={`${topic} topics - ${siteMetadata.title}`}
       />
-      <ListLayout posts={posts} title={`Topic: #${title}`} />
+      <ListLayout
+        posts={posts}
+        title={`#${title}`}
+        description={`该主题下共收录 ${posts.length} 篇文章。`}
+        sprite="terrain"
+        backLink={{ href: '/topics', label: '← topics' }}
+      />
     </>
   )
 }

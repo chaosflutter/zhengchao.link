@@ -5,9 +5,9 @@ export function Tag({ text }: { text: string }) {
   return (
     <Link
       href={`/topics/${kebabCase(text)}`}
-      className="mr-3 text-sm font-medium text-primary-500 hover:text-primary-600 dark:text-primary-400 dark:hover:text-primary-300 md:text-base"
+      className="inline-block border border-bc-ink-dark/20 bg-bc-paper px-2.5 py-0.5 font-mono text-xs text-bc-ink-dark transition-colors duration-150 hover:border-bc-ink-dark hover:bg-bc-gold/25 hover:text-bc-ink-dark"
     >
-      <span>#{text.split(' ').join('-')}</span>
+      #{text.split(' ').join('-')}
     </Link>
   )
 }

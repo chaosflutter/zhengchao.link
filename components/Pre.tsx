@@ -2,79 +2,33 @@ import clsx from 'clsx'
 import React, { useRef, useState } from 'react'
 
 export function Pre({ children }: { children: React.ReactNode }) {
-  const textInput = useRef(null)
-  const [hovered, setHovered] = useState(false)
+  const textInput = useRef<HTMLDivElement | null>(null)
   const [copied, setCopied] = useState(false)
 
-  const onEnter = () => setHovered(true)
-  const onExit = () => {
-    setHovered(false)
-    setCopied(false)
-  }
   const onCopy = () => {
+    if (!textInput.current) return
+    let innerText = textInput.current.innerText || ''
+    innerText = innerText.replace(/^COPY\n|^COPIED\n/i, '')
+    navigator.clipboard.writeText(innerText).catch(() => {})
     setCopied(true)
-    let { innerText } = textInput.current
-    innerText = innerText.replace(/(\$ |copy)/g, ' ')
-    navigator.clipboard.writeText(innerText)
-    setTimeout(() => setCopied(false), 2000)
+    window.setTimeout(() => setCopied(false), 1800)
   }
-
-  const className = clsx(
-    `absolute z-10 right-2 top-2 w-8 h-8 p-1 rounded border-2 bg-gray-700 dark:bg-gray-800`,
-    copied
-      ? 'focus:outline-none focus:border-green-400 border-green-400'
-      : 'border-gray-300'
-  )
 
   return (
-    <div
-      ref={textInput}
-      onMouseEnter={onEnter}
-      onMouseLeave={onExit}
-      className="relative"
-    >
-      {hovered && (
-        <>
-          <button
-            aria-label="Copy code"
-            type="button"
-            className={className}
-            onClick={onCopy}
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              fill="none"
-              className={copied ? 'text-green-400' : 'text-gray-300'}
-            >
-              {copied ? (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
-                />
-              ) : (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
-                />
-              )}
-            </svg>
-          </button>
-          {copied && (
-            <>
-              <span className="copy-text absolute top-2.5 right-12 z-10 rounded-md bg-gray-300 px-1.5 py-0.5 text-base text-gray-800">
-                Copied
-              </span>
-              <span className="absolute top-5 right-11 h-2 w-2 rotate-45 transform bg-gray-300" />
-            </>
-          )}
-        </>
-      )}
+    <div ref={textInput} className="bc-code-wrap relative">
+      <button
+        aria-label={copied ? 'Copied code' : 'Copy code'}
+        type="button"
+        onClick={onCopy}
+        className={clsx(
+          'bc-code-copy absolute top-2.5 right-2.5 z-10 border px-2 py-0.5 font-pixel text-[10px]',
+          copied
+            ? 'border-bc-gold bg-bc-gold text-bc-night'
+            : 'border-bc-ink-light/30 bg-bc-night text-bc-ink-light/80 hover:border-bc-gold hover:text-bc-gold'
+        )}
+      >
+        {copied ? 'COPIED' : 'COPY'}
+      </button>
       <pre>{children}</pre>
     </div>
   )

@@ -1,48 +1,15 @@
 const defaultTheme = require('tailwindcss/defaultTheme')
 const colors = require('tailwindcss/colors')
-/** @type {import('tailwindcss').Config} */
 
+/** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
     './(components|constant|layouts|pages)/**/*.(ts|tsx)',
-    './data/(blog|snippets|authors)/*.mdx',
+    './data/(blog|posts|snippets|authors)/*.mdx',
   ],
   darkMode: 'class',
   theme: {
     extend: {
-      keyframes: {
-        wiggle: {
-          '0%': { transform: 'rotate(0deg)' },
-          '50%': { transform: 'rotate(180deg)' },
-          '100%': { transform: 'rotate(360deg)' },
-        },
-        'music-bar-1': {
-          '0%, 100%': { height: '0%' },
-          '50%': { height: '70%' },
-        },
-        'music-bar-2': {
-          '0%, 100%': { height: '50%' },
-          '25%': { height: '0%' },
-          '75%': { height: '100%' },
-        },
-        'music-bar-3': {
-          '0%, 100%': { height: '70%' },
-          '15%': { height: '100%' },
-          '65%': { height: '0%' },
-        },
-        'music-bar-4': {
-          '0%, 100%': { height: '50%' },
-          '35.7%': { height: '0%' },
-          '85.7%': { height: '70%' },
-        },
-      },
-      animation: {
-        wiggle: 'wiggle 7s linear infinite',
-        'music-bar-1': 'music-bar-1 .8s linear infinite',
-        'music-bar-2': 'music-bar-2 .8s linear infinite',
-        'music-bar-3': 'music-bar-3 .8s linear infinite',
-        'music-bar-4': 'music-bar-4 .8s linear infinite',
-      },
       spacing: {
         '9/16': '56.25%',
       },
@@ -53,19 +20,48 @@ module.exports = {
         14: '3.5rem',
       },
       fontFamily: {
-        sans: ['Outfit', ...defaultTheme.fontFamily.sans],
+        sans: [
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'PingFang SC',
+          'Hiragino Sans GB',
+          'Noto Sans SC',
+          ...defaultTheme.fontFamily.sans,
+        ],
+        pixel: ['Silkscreen', 'JetBrains Mono', 'monospace'],
+        editorial: [
+          'Newsreader',
+          'Noto Serif SC',
+          'Songti SC',
+          'Georgia',
+          'serif',
+        ],
+        mono: ['JetBrains Mono', ...defaultTheme.fontFamily.mono],
       },
       colors: {
-        primary: colors.indigo,
-        gray: colors.gray,
-        dark: '#22272e',
+        bc: {
+          night: '#14171E',
+          paper: '#F7F5EE',
+          'paper-deep': '#EFECE2',
+          'ink-light': '#F4F1E8',
+          'ink-dark': '#161922',
+          body: '#242833',
+          muted: '#5E6270',
+          gold: '#F2BE42',
+          'gold-shade': '#B5811E',
+          'gold-light': '#FCE08B',
+          brick: '#C44D32',
+        },
+        primary: colors.amber,
+        gray: colors.stone,
+        dark: '#14171E',
         code: {
-          green: '#b5f4a5',
-          yellow: '#ffe484',
-          purple: '#d9a9ff',
-          red: '#ff8383',
-          blue: '#93ddfd',
-          white: '#fff',
+          green: '#9BD68B',
+          yellow: '#F2BE42',
+          purple: '#D2B3FF',
+          red: '#E87A5D',
+          blue: '#8ECAE6',
+          white: '#F4F1E8',
         },
         spotify: '#1DB954',
         twitter: '#1da1f2',
@@ -83,45 +79,52 @@ module.exports = {
         'zoom-in': 'zoom-in',
         'zoom-out': 'zoom-out',
       },
-      typography: (theme) => ({
+      typography: {
         DEFAULT: {
           css: {
-            color: theme('colors.gray.700'),
+            color: '#242833',
+            maxWidth: '68ch',
+            lineHeight: '1.9',
             a: {
-              color: theme('colors.primary.500'),
+              color: '#B84026',
+              textDecorationColor: 'rgba(196, 77, 50, 0.35)',
+              textUnderlineOffset: '3px',
               '&:hover': {
-                color: theme('colors.primary.600'),
+                color: '#161922',
+                textDecorationColor: '#161922',
               },
-              code: { color: theme('colors.primary.400') },
+              code: { color: '#B84026' },
             },
             h1: {
               fontWeight: '700',
-              letterSpacing: theme('letterSpacing.tight'),
-              color: theme('colors.gray.900'),
+              letterSpacing: '-0.02em',
+              color: '#161922',
             },
             h2: {
               fontWeight: '700',
-              letterSpacing: theme('letterSpacing.tight'),
-              color: theme('colors.gray.900'),
+              letterSpacing: '-0.015em',
+              color: '#161922',
+              marginTop: '2.2em',
+              marginBottom: '0.8em',
             },
             h3: {
               fontWeight: '600',
-              color: theme('colors.gray.900'),
-            },
-            h4: {
-              fontSize: '1.166667em',
+              color: '#161922',
+              marginTop: '1.8em',
             },
             'h4,h5,h6': {
-              color: theme('colors.gray.900'),
+              color: '#161922',
+              fontWeight: '600',
             },
             code: {
-              color: theme('colors.pink.500'),
-              backgroundColor: theme('colors.gray.100'),
-              paddingLeft: '4px',
-              paddingRight: '4px',
+              color: '#161922',
+              backgroundColor: '#EAE6D9',
+              paddingLeft: '5px',
+              paddingRight: '5px',
               paddingTop: '2px',
               paddingBottom: '2px',
-              borderRadius: '0.25rem',
+              borderRadius: '2px',
+              fontWeight: '500',
             },
             'code::before': {
               content: 'none',
@@ -129,90 +132,38 @@ module.exports = {
             'code::after': {
               content: 'none',
             },
-            hr: { borderColor: theme('colors.gray.200') },
-            'ol li::before': {
+            hr: {
+              borderColor: 'rgba(22, 25, 34, 0.16)',
+              borderStyle: 'dashed',
+            },
+            strong: {
+              color: '#161922',
               fontWeight: '600',
-              color: theme('colors.gray.500'),
             },
-            'ul li::before': {
-              backgroundColor: theme('colors.gray.500'),
-            },
-            strong: { color: theme('colors.gray.600') },
             blockquote: {
-              color: theme('colors.gray.900'),
-              borderLeftColor: theme('colors.gray.200'),
+              color: '#343946',
+              borderLeftColor: '#F2BE42',
+              borderLeftWidth: '3px',
+              fontStyle: 'normal',
             },
-          },
-        },
-        lg: {
-          'ol li::marker': {
-            content: 'none',
-          },
-          'ul li::marker': {
-            content: 'none',
-          },
-          ul: {
-            paddingLeft: '0px',
-          },
-          'ul > li': {
-            paddingLeft: '0px',
-          },
-        },
-        dark: {
-          css: {
-            color: theme('colors.gray.300'),
-            a: {
-              color: theme('colors.primary.400'),
-              '&:hover': {
-                color: theme('colors.primary.200'),
-              },
-              code: { color: theme('colors.primary.400') },
-            },
-            h1: {
-              fontWeight: '700',
-              letterSpacing: theme('letterSpacing.tight'),
-              color: theme('colors.gray.100'),
-            },
-            h2: {
-              fontWeight: '700',
-              letterSpacing: theme('letterSpacing.tight'),
-              color: theme('colors.gray.100'),
-            },
-            h3: {
+            'ol li::marker': {
+              fontFamily: "'JetBrains Mono', monospace",
+              color: '#C44D32',
               fontWeight: '600',
-              color: theme('colors.gray.100'),
             },
-            'h4,h5,h6': {
-              color: theme('colors.gray.100'),
+            'ul li::marker': {
+              color: '#C44D32',
             },
-            hr: { borderColor: theme('colors.gray.700') },
-            'ol li:before': {
-              fontWeight: '600',
-              color: theme('colors.gray.400'),
-            },
-            'ul li:before': {
-              backgroundColor: theme('colors.gray.400'),
-            },
-            strong: { color: theme('colors.gray.100') },
             thead: {
-              color: theme('colors.gray.100'),
+              borderBottomColor: '#161922',
             },
-            tbody: {
-              tr: {
-                borderBottomColor: theme('colors.gray.700'),
-              },
-            },
-            blockquote: {
-              color: theme('colors.gray.100'),
-              borderLeftColor: theme('colors.gray.700'),
+            'tbody tr': {
+              borderBottomColor: 'rgba(22, 25, 34, 0.12)',
             },
           },
         },
-      }),
+      },
     },
-  },
-  variants: {
-    typography: ['dark'],
   },
   plugins: [require('@tailwindcss/forms'), require('@tailwindcss/typography')],
 }
