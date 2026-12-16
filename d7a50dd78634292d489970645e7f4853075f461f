@@ -1,0 +1,7 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "bzl_git_version": "0.1.56",
+  "base_commit_sha": "d7a50dd78634292d489970645e7f4853075f461f",
+  "prompts": {}
+}
